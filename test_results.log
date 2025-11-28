@@ -1,0 +1,12 @@
+2025-04-15 13:37:02,523 - INFO - Test Accuracy: 0.8776
+2025-04-15 13:37:02,523 - INFO - Average Confidence: 0.8419
+2025-04-15 13:37:02,527 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.91      0.72      0.81      1408
+           1       0.86      0.96      0.91      2556
+
+    accuracy                           0.88      3964
+   macro avg       0.89      0.84      0.86      3964
+weighted avg       0.88      0.88      0.87      3964
+

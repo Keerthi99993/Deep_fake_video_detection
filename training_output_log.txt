@@ -1,0 +1,8 @@
+Training accuracy:
+2025-04-11 20:52:12,762 - Train Acc: 0.9008, Train Precision: 0.9002
+2025-04-11 20:52:12,762 - Val Acc: 0.9688, Val Precision: 0.9695
+2025-04-11 20:52:12,762 - Confusion Matrix:
+[[1708  146]
+ [  19 3412]]
+
+
